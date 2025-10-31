@@ -1,15 +1,20 @@
 {
-  "name": "demo-mcp-server",
+  "name": "@iflow-mcp/mcp-demo",
   "version": "1.0.0",
+  "bin": {
+    "mcp-demo": "build/index.js"
+  },
   "scripts": {
     "start": "npx tsx demo.ts",
-    "dev": "npx tsx demo.ts"
+    "dev": "npx tsx demo.ts",
+    "build": "tsc demo.ts --outDir build --target es2022 --module commonjs --moduleResolution node"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.13.0",
     "zod": "^3.22.4"
   },
   "devDependencies": {
+    "@types/node": "^24.9.2",
     "tsx": "^4.0.0",
     "typescript": "^5.0.0"
   }
